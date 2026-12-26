@@ -4,7 +4,7 @@ Distribuição da extensão do [Textonance](https://textonance.vercel.app). O ap
 
 ## Instalação manual
 
-1. Baixe **textonance-chrome.zip** na [versão estável mais recente](https://github.com/drathayde/textonance-ext/releases/latest).
+1. Baixe **textonance-chrome.zip** na [versão estável mais recente](https://github.com/drathayde/transcribe_ext/releases/latest).
 2. Extraia o ZIP em uma pasta permanente.
 3. No Chrome, abra `chrome://extensions` e ative o modo do desenvolvedor.
 4. Clique em **Carregar sem compactação** e selecione a pasta que contém `manifest.json`.
